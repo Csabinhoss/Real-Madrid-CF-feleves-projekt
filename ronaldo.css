@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #0b1b3a;
+  background: white;
+}
+
+.fejlec {
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background: navy;
+  border-bottom: 6px solid yellow;
+}
+
+.fejlec h1 {
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.fejlec p {
+  margin: 8px 0 0;
+  color: yellow;
+}
+
+.oldal {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.tartalom {
+  padding: 20px;
+  background: white;
+  border: 3px solid navy;
+}
+
+.resz {
+    margin-bottom: 40px
+}
+
+ul {
+    padding: 0px
+}
+
+.indokok li {
+    margin-bottom: 12px;
+    padding: 12px 16px;
+    background: white;
+    border-left: 4px solid navy
+}
+
+.szamok li {
+    display: inline-block;
+    margin-right: 30px;
+}
+
+.szamok strong {
+  display: block;
+  font-size: 32px;
+  color: navy;
+}
+
+.pillanatok li {
+    margin-bottom: 20px;
+}
+
+.pillanatok strong {
+  display: block;
+  font-size: 20px;
+  color: yellow;
+}
+
+.trofeak li {
+    margin-bottom: 12px;
+    padding: 12px 16px;
+    background: white;
+}
+
+.trofeak strong {
+  font-size: 20px;
+  color: navy;
+}
+
+.trofeak span {
+  display: block;
+  font-size: 15px;
+  color: navy;
+}
+
+.zaras {
+    padding: 5px;
+    background: navy;
+    color: white;
+}
+
+.zaras h2 {
+    color: yellow
+}
+
+a:visited {
+    color: blue
+}
+
+a:hover {
+    color: yellow
+}
+
+.kozepre {
+    text-align: center
+}
