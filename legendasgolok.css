@@ -58,3 +58,19 @@ a:visited {
 a:hover {
     color: yellow
 }
+
+h2 {
+    font-size: 30px;
+    text-align: center;
+}
+
+.gol {
+    margin-top: 20px;
+    text-align: center;
+}
+
+div {
+    background-color: gray;
+    padding: 20px;
+    border-radius: 10px;
+}
