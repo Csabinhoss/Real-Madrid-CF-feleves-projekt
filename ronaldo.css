@@ -38,23 +38,23 @@ body {
 }
 
 .resz {
-    margin-bottom: 40px
+  margin-bottom: 40px
 }
 
 ul {
-    padding: 0px
+  padding: 0px
 }
 
 .indokok li {
-    margin-bottom: 12px;
-    padding: 12px 16px;
-    background: white;
-    border-left: 4px solid navy
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  background: white;
+  border-left: 4px solid navy
 }
 
 .szamok li {
-    display: inline-block;
-    margin-right: 30px;
+  display: inline-block;
+  margin-right: 30px;
 }
 
 .szamok strong {
@@ -64,7 +64,7 @@ ul {
 }
 
 .pillanatok li {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 .pillanatok strong {
@@ -74,9 +74,9 @@ ul {
 }
 
 .trofeak li {
-    margin-bottom: 12px;
-    padding: 12px 16px;
-    background: white;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  background: white;
 }
 
 .trofeak strong {
@@ -91,23 +91,23 @@ ul {
 }
 
 .zaras {
-    padding: 5px;
-    background: navy;
-    color: white;
+  padding: 5px;
+  background: navy;
+  color: white;
 }
 
 .zaras h2 {
-    color: yellow
+  color: yellow
 }
 
 a:visited {
-    color: blue
+  color: blue
 }
 
 a:hover {
-    color: yellow
+  color: yellow
 }
 
 .kozepre {
-    text-align: center
+  text-align: center
 }
